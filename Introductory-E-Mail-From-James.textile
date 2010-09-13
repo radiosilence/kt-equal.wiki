@@ -1,0 +1,19 @@
+Hello all.
+
+Karlos and Rich had a meeting today, I overslept, and it was short notice anyway, so I'll leave it up to Karlos or someone to sort out another meeting time.
+
+I'm not sure of the exact arrangements in the team at the moment, I seem to be the defacto developer, and Karlos seems to the defacto manager. The best thing to do would be to post on the wiki (will explain) with your current skills and ideas and what you think you'd be best at.
+
+As I seem to be the developer, I've set up a github page (http://github.com/radiosilence/hci1) for our code repository (this includes media, mockups, etc. though) and this means that we also get..
+
+A WIKI!
+
+So basically the best thing you can all do right now is get a github account at https://github.com/signup/free (it is pretty easy) and then e-mail me back your username so I can add you to the project collaborators, and you can then add/edit to the wiki.
+
+Useful URLs:
+	
+* Project Wiki: http://wiki.github.com/radiosilence/hci1
+* Project Bug-tracker: http://github.com/radiosilence/hci1/issues
+* Project Source-tree: http://github.com/radiosilence/hci1
+
+You probably don't need to worry about the last two unless you're a developer or a designer and need to make commits etc. The wiki should prove very useful, though, for things like MSNs, contact info, etc.
