@@ -1,3 +1,5 @@
 Welcome to the hci1 wiki!
+* [[Team Member Information]]
 
-[[Introductory E-Mail From James]]
+Useful E-Mails:
+* [[Introductory E-Mail From James]]
